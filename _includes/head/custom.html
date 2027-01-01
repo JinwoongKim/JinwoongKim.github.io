@@ -2,4 +2,8 @@
 
 <!-- insert favicons. use https://realfavicongenerator.net/ -->
 
+{% if page.noindex %}
+<meta name="robots" content="noindex, nofollow, noarchive">
+{% endif %}
+
 <!-- end custom head snippets -->
